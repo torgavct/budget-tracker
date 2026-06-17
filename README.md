@@ -12,7 +12,7 @@
 
 ---
 
-## 📖 About
+##  About
 
 **CostTrack** is a mobile app designed to help users easily track and manage their personal savings and expenses. The app provides a clear overview of your financial status, lets you create savings goals, and log transactions in real time.
 
@@ -22,7 +22,7 @@ CostTrack is primarily aimed at young adults and students, but can be used by an
 
 ---
 
-## Features
+##  Features
 
 - 🔐 **Authentication** — Register and log in securely via Firebase Authentication
 - 🏠 **Home Screen** — View your total saved amount, updated live from Firestore
@@ -35,7 +35,7 @@ CostTrack is primarily aimed at young adults and students, but can be used by an
 
 ---
 
-## Navigation
+##  Navigation
 
 The app uses a bottom navigation bar with four pages:
 
@@ -61,7 +61,7 @@ The app uses a bottom navigation bar with four pages:
 
 ---
 
-## Architecture
+##  Architecture
 
 - **Self-contained widgets** — Each screen/widget manages its own state and content independently, avoiding cross-branch dependencies in the widget tree
 - **Provider** — Used for app-wide state management where needed
@@ -70,7 +70,7 @@ The app uses a bottom navigation bar with four pages:
 
 ---
 
-## Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -103,7 +103,7 @@ The app uses a bottom navigation bar with four pages:
 
 ---
 
-## Project Structure
+##  Project Structure
 
 ```
 lib/
@@ -116,13 +116,6 @@ lib/
 ```
 
 ---
-
-## 📸 Screenshots
-
-> Place your screenshots in a `/screenshots` folder in the root of the project and name them `screenshot1.png`, `screenshot2.png`, and `screenshot3.png`.
-
----
-
 ##  Security
 
 - Passwords are validated for strength before account creation
